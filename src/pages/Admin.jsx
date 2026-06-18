@@ -140,7 +140,7 @@ export default function Admin() {
                           <img
                             src={url}
                             alt={`写真${i + 1}`}
-                            className="w-20 h-20 object-cover rounded-lg"
+                            className="w-40 h-40 object-cover rounded-lg"
                           />
                           <button
                             onClick={() => handleDownload(url, `lacina-${report.id}-${i + 1}.jpg`)}
