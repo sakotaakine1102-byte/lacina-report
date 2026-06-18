@@ -1,0 +1,1 @@
+{"name":"LACINA 報告アプリ","short_name":"LACINA","description":"LACINA活動報告アプリ","start_url":"/lacina-report/","display":"standalone","background_color":"#ffffff","theme_color":"#2563eb","lang":"en","scope":"/lacina-report/","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
